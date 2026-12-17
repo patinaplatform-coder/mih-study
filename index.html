@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&family=Gloock&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="patina.css?v=3">
-<script src="api.js?v=3"></script>
+<script src="api.js?v=4"></script>
 <script>
 /* Patina study (17 Dec 2026). Static page on GitHub Pages; answers are sent to the study's Apps Script endpoint by fetch.
    ?p=artist opens the artist study, anything else opens Booker's Eye. ?lang= en|pt|es|de|fr|ja|zh. */
@@ -39,8 +39,8 @@
 <div class="ov" id="ov"><div class="panel" id="panel"></div></div>
 <noscript><p style="padding:24px">Please turn on JavaScript to answer the study.</p></noscript>
 <script>
-document.getElementById('ttl').textContent=PAGE_KIND==='artist'?'Patina Artist Study':"Booker's Eye";
-document.write('<script src="'+(PAGE_KIND==='artist'?'artist':'booker')+'.js?v=3"><\/script>');
+document.getElementById('ttl').textContent=PAGE_KIND==='artist'?'Patina Artist Study':PAGE_KIND==='legacy'?'':"Booker's Eye";
+document.write('<script src="'+(PAGE_KIND==='artist'?'artist':PAGE_KIND==='legacy'?'legacy':'booker')+'.js?v=4"><\/script>');
 </script>
 </body>
 </html>

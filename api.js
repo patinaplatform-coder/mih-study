@@ -11,7 +11,7 @@ var q=new URLSearchParams(location.search),P={};
 if(!P.src){var ua=navigator.userAgent;P.src=/Instagram/i.test(ua)?'instagram':/FBAN|FBAV|FB_IAB/.test(ua)?'facebook':/WhatsApp/i.test(ua)?'whatsapp':/musical_ly|TikTok|BytedanceWebview/i.test(ua)?'tiktok':'';if(!P.src)delete P.src}
 var lang=(P.lang||'').toLowerCase();if(!LANGS.some(function(x){return x[0]===lang}))lang='en';
 window.LANG=lang;window.SRC=P.src||'';window.SID=P.s||'';window.RK=P.r||'';
-window.PAGE_KIND=P.p==='artist'?'artist':'booker';
+window.PAGE_KIND=P.p==='artist'?'artist':(P.p&&P.p!=='booker')?'legacy':'booker';
 window.STUDY_EXEC=EXEC;
 
 function call(fn,args,ok,bad){
