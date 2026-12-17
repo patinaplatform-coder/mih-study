@@ -182,3 +182,5 @@ th{font:500 11px/16px var(--f-m);letter-spacing:.08em;text-transform:uppercase;c
 label.f+.split{margin-top:0}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.box input+.chips,.box input+.split,.per input+.chips{margin-top:12px}
+.box .chips+label.f{margin-top:18px}
