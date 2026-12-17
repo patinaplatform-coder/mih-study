@@ -2,58 +2,45 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MIH study</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E0E0D">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
 <meta name="robots" content="noindex">
-<style>
- html,body{margin:0;height:100%;background:#f6f3ee;color:#1b1b1b;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
- .wait{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}
- .dot{width:10px;height:10px;border-radius:50%;background:#2f6f62;animation:p 1s infinite alternate}
- @keyframes p{to{opacity:.2}}
- a{color:#2f6f62}
-</style>
+<title>Patina study</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&family=Gloock&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="patina.css?v=3">
+<script src="api.js?v=3"></script>
+<script>
+/* Patina study (17 Dec 2026). Static page on GitHub Pages; answers are sent to the study's Apps Script endpoint by fetch.
+   ?p=artist opens the artist study, anything else opens Booker's Eye. ?lang= en|pt|es|de|fr|ja|zh. */
+(function(){var a=PAGE_KIND==='artist';document.title=a?'Patina Artist Study':"Booker's Eye · Patina";
+ if(LANG!=='en')document.write('<script src="i18n-'+LANG+'.js?v=3"><\/script>')})();
+</script>
 </head>
 <body>
-<div class="wait" id="wait"><div class="dot"></div><div id="msg">MIH</div></div>
+<header class="top">
+  <div class="toprow">
+    <span class="mark" role="img" aria-label="Patina"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -118 414 152" aria-hidden="true" focusable="false"><g fill="#EDEAE4"><path d="M0 0V10Q36 10 58.0 32.0Q80 54 80 90V660Q80 696 58.0 718.0Q36 740 0 740V750H334Q411 749 468.5 723.5Q526 698 558.5 653.0Q591 608 591 547Q591 486 558.5 440.5Q526 395 466.5 369.5Q407 344 326 344H234V90Q234 54 256.0 32.0Q278 10 314 10H316V0ZM234 357H293Q336 357 367.5 381.5Q399 406 416.5 449.0Q434 492 434 547Q434 602 416.5 645.0Q399 688 367.0 712.5Q335 737 292 737H234Z" transform="translate(0.00 0) scale(0.13333 -0.13333)"/><path d="M166 -14Q105 -14 68.0 19.0Q31 52 31 106Q31 129 39.0 149.5Q47 170 69 190Q92 210 132.0 231.5Q172 253 238 277L331 311V386Q331 443 313.0 476.5Q295 510 263 510Q225 509 198.5 460.0Q172 411 163 324L55 386Q72 427 107.0 458.0Q142 489 187.5 506.0Q233 523 283 523Q368 523 421.5 475.5Q475 428 475 346V105Q475 47 514 47Q537 47 559 72L567 65Q541 30 504.0 8.0Q467 -14 432 -14Q394 -14 366.5 12.0Q339 38 332 81Q283 31 246.5 8.5Q210 -14 166 -14ZM241 48Q263 48 283.5 59.0Q304 70 330 95L331 298L291 283Q240 264 213.0 244.5Q186 225 175.5 201.0Q165 177 165 146Q165 103 186.5 75.5Q208 48 241 48Z" transform="translate(83.47 0) scale(0.13333 -0.13333)"/><path d="M217 -14Q165 -14 132.0 19.0Q99 52 99 105V490H14V503Q83 508 137.5 547.0Q192 586 227 652H243V508H376L366 490H243V127Q243 47 297 47Q315 47 338.5 58.0Q362 69 383 87V77Q350 35 305.0 10.5Q260 -14 217 -14Z" transform="translate(154.00 0) scale(0.13333 -0.13333)"/><path d="M7 0V10H8Q44 10 66.0 32.0Q88 54 88 90V418Q88 456 72.5 477.0Q57 498 7 498V508H109Q160 508 187 519Q212 530 222 546H232V90Q232 54 254.0 32.0Q276 10 312 10H313V0ZM159 609Q123 609 99.5 632.5Q76 656 76 692Q76 728 99.5 751.5Q123 775 159 775Q194 775 217.5 751.0Q241 727 241 692Q241 657 217.5 633.0Q194 609 159 609Z" transform="translate(205.20 0) scale(0.13333 -0.13333)"/><path d="M6 0V10H7Q43 10 65.0 32.0Q87 54 87 90V418Q87 456 71.5 477.0Q56 498 6 498V508H105Q156 508 183 519Q208 530 218 546H228L229 406Q255 458 308.0 490.0Q361 522 420 522Q487 522 527.5 478.0Q568 434 568 362V90Q568 54 590.0 32.0Q612 10 648 10H649V0H344V10H345Q381 10 403.0 32.0Q425 54 425 90V372Q425 422 405.5 452.0Q386 482 354 482Q323 482 289.5 455.5Q256 429 231 384V90Q231 54 253.0 32.0Q275 10 311 10H312V0Z" transform="translate(247.20 0) scale(0.13333 -0.13333)"/><path d="M166 -14Q105 -14 68.0 19.0Q31 52 31 106Q31 129 39.0 149.5Q47 170 69 190Q92 210 132.0 231.5Q172 253 238 277L331 311V386Q331 443 313.0 476.5Q295 510 263 510Q225 509 198.5 460.0Q172 411 163 324L55 386Q72 427 107.0 458.0Q142 489 187.5 506.0Q233 523 283 523Q368 523 421.5 475.5Q475 428 475 346V105Q475 47 514 47Q537 47 559 72L567 65Q541 30 504.0 8.0Q467 -14 432 -14Q394 -14 366.5 12.0Q339 38 332 81Q283 31 246.5 8.5Q210 -14 166 -14ZM241 48Q263 48 283.5 59.0Q304 70 330 95L331 298L291 283Q240 264 213.0 244.5Q186 225 175.5 201.0Q165 177 165 146Q165 103 186.5 75.5Q208 48 241 48Z" transform="translate(332.40 0) scale(0.13333 -0.13333)"/></g></svg></span>
+    <span class="sep" aria-hidden="true"></span>
+    <h1 class="brand" id="ttl"></h1>
+    <span class="pill" id="st" role="status">Not saved yet</span>
+    <div class="lgw" id="lg"></div>
+  </div>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+</header>
+<main class="wrap">
+  <section id="main" aria-live="polite"></section>
+  <aside class="side" id="side"></aside>
+</main>
+<div class="ov" id="ov"><div class="panel" id="panel"></div></div>
+<noscript><p style="padding:24px">Please turn on JavaScript to answer the study.</p></noscript>
 <script>
-/* MIH study gateway (9 Dec 2026).
-   Serves the study pages from a normal web address instead of Google's sandboxed frame,
-   so they open inside Instagram, Facebook, TikTok and WhatsApp in-app browsers.
-   Page HTML and saving both still go through the same Apps Script deployment. */
-(function(){
-var EXEC='https://script.google.com/macros/s/AKfycbz4PTH6yHVGSI1vOOMLtXW9zIqil75YyWZ9WpNyhUeN0R9Ufu085vivqwLRKhHaPILDGQ/exec';
-var SELF=location.origin+location.pathname;
-var q=new URLSearchParams(location.search), P={};
-['p','lang','src','r','s'].forEach(function(k){var v=q.get(k);if(v)P[k]=v.slice(0,80)});
-if(!P.src){var ua=navigator.userAgent;P.src=/Instagram/i.test(ua)?'instagram':/FBAN|FBAV|FB_IAB/.test(ua)?'facebook':/WhatsApp/i.test(ua)?'whatsapp':/musical_ly|TikTok/i.test(ua)?'tiktok':''; if(!P.src)delete P.src}
-var qs=Object.keys(P).map(function(k){return k+'='+encodeURIComponent(P[k])}).join('&');
-var direct=EXEC+(qs?'?'+qs:'');
-var T={en:'This is taking longer than usual.',pt:'Está demorando mais que o normal.',es:'Está tardando más de lo normal.',de:'Das dauert länger als sonst.',fr:'Le chargement prend plus de temps que prévu.',ja:'読み込みに時間がかかっています。',zh:'加载时间比平时长。'};
-var O={en:'Open the study directly',pt:'Abrir o estudo diretamente',es:'Abrir el estudio directamente',de:'Studie direkt öffnen',fr:'Ouvrir l’étude directement',ja:'調査を直接開く',zh:'直接打开调研'};
-function slow(){var l=T[P.lang]?P.lang:'en';document.getElementById('msg').innerHTML=T[l]+'<br><a href="'+direct+'">'+O[l]+'</a>'}
-var timer=setTimeout(slow,15000);
-
-/* Stand-in for google.script.run: same calls, sent to the Apps Script doPost. */
-var SHIM='<script>(function(){var EXEC='+JSON.stringify(EXEC)+',PARAMS='+JSON.stringify(P)+';'+
- 'function call(fn,args,ok,bad){fetch(EXEC,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({fn:fn,args:args})})'+
- '.then(function(r){return r.json()}).then(function(j){if(j&&j.ok){ok&&ok(j.v)}else{bad&&bad(new Error((j&&j.err)||"error"))}}).catch(function(e){bad&&bad(e)})}'+
- 'function runner(ok,bad){return new Proxy({},{get:function(_,k){if(k==="withSuccessHandler")return function(h){return runner(h,bad)};'+
- 'if(k==="withFailureHandler")return function(h){return runner(ok,h)};if(k==="withUserObject")return function(){return runner(ok,bad)};'+
- 'return function(){call(k,[].slice.call(arguments),ok,bad)}}})}'+
- 'window.google={script:{run:runner(null,null),url:{getLocation:function(cb){cb({parameter:PARAMS,parameters:{},hash:""})}},host:{close:function(){},setHeight:function(){},setWidth:function(){}}}};})();<\/script>';
-
-fetch(EXEC+'?api=page'+(qs?'&'+qs:''),{method:'GET'})
- .then(function(r){return r.json()})
- .then(function(j){
-   if(!j||!j.html)throw new Error('no page');
-   clearTimeout(timer);
-   var html=j.html.split(EXEC).join(SELF).replace(/target="_top"/g,'');
-   html=/<head[^>]*>/i.test(html)?html.replace(/<head[^>]*>/i,function(m){return m+SHIM}):SHIM+html;
-   document.open();document.write(html);document.close();
-   if(j.title)document.title=j.title;
- })
- .catch(function(){clearTimeout(timer);slow()});
-})();
+document.getElementById('ttl').textContent=PAGE_KIND==='artist'?'Patina Artist Study':"Booker's Eye";
+document.write('<script src="'+(PAGE_KIND==='artist'?'artist':'booker')+'.js?v=3"><\/script>');
 </script>
 </body>
 </html>
